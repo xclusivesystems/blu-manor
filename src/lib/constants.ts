@@ -75,7 +75,7 @@ export const siteConfig: SiteConfig = {
   name: "Blu Manor",
   tagline: "Second Chance Transitional Housing",
   description:
-    "Safe, structured, and affordable transitional housing for men and women reentering the community in Tampa Bay, FL. Felon-friendly, move-in ready, $850/month all-inclusive for shared rooms.",
+    "Safe, structured, and affordable transitional housing for men and women reentering the community in Tampa Bay, FL. Felon-friendly, move-in ready, shared rooms starting at $900/month all-inclusive.",
   // www, matching the canonical host every other surface already declares:
   // sitemap.ts BASE, robots.ts host + sitemap, layout metadataBase and both
   // <link rel="canonical"> tags. This was the one outlier saying apex, and it
@@ -149,7 +149,7 @@ export const housing: HousingOption[] = [
   {
     id: "shared-room",
     type: "Shared Room",
-    price: "$850",
+    price: "$900",
     pricePeriod: "/month",
     features: [
       "Two twin beds",
@@ -163,10 +163,10 @@ export const housing: HousingOption[] = [
     availability: "Available",
   },
   {
-    id: "private-room",
-    type: "Private Room",
-    price: "Call",
-    pricePeriod: " for pricing",
+    id: "individual-room",
+    type: "Individual Room",
+    price: "$1,100",
+    pricePeriod: "/month",
     features: [
       "Private bedroom",
       "Personal dresser & storage",
@@ -245,7 +245,7 @@ export const faq: FaqItem[] = [
       "We welcome adults 18 and older, including men and women, who are committed to maintaining employment or verified income, following house rules, and working toward stability. We are felon-friendly and work with individuals on probation, parole, or pretrial supervision.",
   },
   {
-    question: "What does the $850/month shared room rate include?",
+    question: "What does the shared room rate (starting at $900/month) include?",
     answer:
       "Your monthly rate covers a fully furnished shared room (twin bed, dresser, flat-screen TV), all utilities, Wi-Fi, and access to on-site laundry. There are no hidden fees — everything is included in one simple payment.",
   },

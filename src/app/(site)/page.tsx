@@ -43,7 +43,7 @@ export default function HomePage() {
               Safe &bull; Structured &bull; Affordable Living
             </p>
             <p className="text-muted text-lg md:text-xl leading-relaxed max-w-2xl mx-auto mb-8">
-              Shared rooms starting at $850/month with utilities and Wi-Fi included. Professionally managed, felon-friendly housing designed to help men and women rebuild and thrive.
+              Shared rooms starting at $900/month with utilities and Wi-Fi included. Professionally managed, felon-friendly housing designed to help men and women rebuild and thrive.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
               <Button href={`tel:${siteConfig.phoneResident.replace(/-/g, "")}`} size="lg">
@@ -138,8 +138,8 @@ export default function HomePage() {
           <AnimatedSection>
             <SectionHeader
               label="Housing"
-              title="Shared Rooms Starting at $850/month"
-              description="Shared and private rooms available — fully furnished with everything included. No hidden fees, no surprises."
+              title="Shared Rooms Starting at $900/month"
+              description="Shared and individual rooms available — fully furnished with everything included. No hidden fees, no surprises."
               className="mb-12"
             />
           </AnimatedSection>
@@ -149,7 +149,8 @@ export default function HomePage() {
                 <Card className="h-full">
                   <div className="flex items-end justify-between mb-6">
                     <h3 className="text-foreground font-semibold text-xl">{option.type}</h3>
-                    <div>
+                    <div className="text-right">
+                      <span className="block text-muted text-xs uppercase tracking-wide">Starting at</span>
                       <span className="text-3xl font-bold text-primary font-[family-name:var(--font-libre)]">
                         {option.price}
                       </span>
@@ -177,7 +178,7 @@ export default function HomePage() {
           <AnimatedSection delay={0.2}>
             <div className="text-center">
               <p className="text-muted text-base leading-relaxed mb-5 max-w-2xl mx-auto">
-                One simple rate so you can focus on rebuilding your life. Call to check current availability and pricing for private rooms.
+                Simple, all-inclusive rates so you can focus on rebuilding your life. Call to check current availability.
               </p>
               <Button href="/housing">
                 View Full Details

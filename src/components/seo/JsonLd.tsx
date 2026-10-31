@@ -32,7 +32,7 @@ import { siteConfig, faq, housing } from "@/lib/constants";
  * `logo` and `image` point at `/img/`, not the legacy `/images/` — the rebuild
  * moved that directory, so both old URLs 404'd. The OG image was rebuilt rather
  * than restored: the legacy PNG read "$750/month All-Inclusive" when the real
- * rate is $850.
+ * shared-room rate starts at $900.
  */
 
 const AREA_SERVED = [
@@ -53,10 +53,11 @@ const AVAILABILITY: Record<string, string> = {
 /**
  * One Offer per room type, generated from `housing`.
  *
- * A price is emitted ONLY when the constants hold a real number. The private
- * room is "Call" / " for pricing", and inventing a figure for it — or copying
- * the shared-room rate across — would be exactly the fabrication this markup
+ * A price is emitted ONLY when the constants hold a real number. If a room
+ * type is ever "Call" / " for pricing", inventing a figure for it — or copying
+ * another room's rate across — would be exactly the fabrication this markup
  * exists to avoid. Such an offer carries availability and inclusions only.
+ * Prices in `housing` are starting rates, so they are emitted as `minPrice`.
  */
 function offersFromHousing() {
   return housing.map((room) => {
@@ -78,7 +79,7 @@ function offersFromHousing() {
       offer.priceCurrency = "USD";
       offer.priceSpecification = {
         "@type": "UnitPriceSpecification",
-        price: amount,
+        minPrice: amount,
         priceCurrency: "USD",
         unitCode: "MON", // per month
         unitText: "month",

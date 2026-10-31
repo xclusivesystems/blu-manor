@@ -14,7 +14,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Housing Locations — Transitional Housing Across Tampa Bay | Blu Manor",
   description:
-    "Blu Manor operates 5+ transitional housing properties across the Tampa Bay area. Fully furnished shared rooms at $850/month, all utilities included. Felon-friendly and move-in ready.",
+    "Blu Manor operates 5+ transitional housing properties across the Tampa Bay area. Fully furnished shared rooms starting at $900/month, all utilities included. Felon-friendly and move-in ready.",
   alternates: { canonical: "/housing" },
 };
 
@@ -27,7 +27,8 @@ const amenities = [
 ];
 
 const feeSchedule = [
-  { item: "Shared Room Rate", details: "Starting at $850 per month" },
+  { item: "Shared Room Rate", details: "Starting at $900 per month" },
+  { item: "Individual Room Rate", details: "Starting at $1,100 per month" },
   { item: "Utilities", details: "Included" },
   { item: "Wi-Fi", details: "Included" },
   { item: "Laundry", details: "On-site, Included" },
@@ -63,7 +64,7 @@ export default function HousingPage() {
             <SectionHeader
               label="What's Included"
               title="Fully Furnished Rooms"
-              description="Shared rooms start at $850/month across the Tampa Bay area. All-inclusive — no hidden fees, no surprises. Private room pricing available by request."
+              description="Shared rooms start at $900/month and individual rooms start at $1,100/month across the Tampa Bay area. All-inclusive — no hidden fees, no surprises."
             />
             <p className="text-center text-sm text-muted mt-4">
               Call{" "}
@@ -114,7 +115,8 @@ export default function HousingPage() {
 
                 <div className="border-t border-border pt-5">
                   <p className="text-foreground font-semibold mb-4">
-                    <span className="text-2xl font-bold text-primary font-[family-name:var(--font-libre)]">$850</span>
+                    Starting at{" "}
+                    <span className="text-2xl font-bold text-primary font-[family-name:var(--font-libre)]">$900</span>
                     /month — All Inclusive
                   </p>
                   <a
@@ -175,6 +177,26 @@ export default function HousingPage() {
                   ))}
                 </tbody>
               </table>
+            </div>
+          </AnimatedSection>
+
+          {/* Specialized Housing Accommodations */}
+          <AnimatedSection delay={0.1} className="mt-12">
+            <div className="max-w-[700px] mx-auto rounded-xl bg-bg-card border border-border border-l-4 border-l-primary p-6 md:p-8">
+              <h3 className="font-[family-name:var(--font-libre)] text-2xl font-bold text-foreground tracking-tight mb-4">
+                Specialized Housing Accommodations
+              </h3>
+              <div className="space-y-4 text-sm text-muted leading-relaxed">
+                <p>
+                  Blu Manor also offers housing opportunities for individuals with specific residency requirements or living restrictions. Accommodations are subject to eligibility, availability, and individual circumstances.
+                </p>
+                <p>
+                  Please note: Specialized housing rates, fees, and requirements may differ from our standard housing options.
+                </p>
+                <p>
+                  For additional information, availability, and pricing, please contact Blu Manor directly.
+                </p>
+              </div>
             </div>
           </AnimatedSection>
         </div>
