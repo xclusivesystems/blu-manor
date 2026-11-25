@@ -54,6 +54,9 @@ export const metadata: Metadata = {
       "Safe, structured, felon-friendly transitional housing in the Tampa Bay area.",
     images: ["/img/og-image.png"],
   },
+  // Search Console ownership (URL-prefix property https://www.<domain>/).
+  // Keep this: removing it un-verifies the property.
+  verification: { google: "XTbBoa7ZNilrU9LPH5_hCY-dezndRd9NFb6JxzbTklI" },
 };
 
 export default function SiteLayout({
