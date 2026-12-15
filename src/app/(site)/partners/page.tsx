@@ -133,11 +133,11 @@ export default function PartnersPage() {
               Want to Learn More About Partnering?
             </h2>
             <p className="text-muted text-lg mb-8">
-              Download our Reentry Partner Packet or call to discuss how we can work together.
+              Ask for our Reentry Partner Packet or call to discuss how we can work together.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button href="/resources" variant="primary" size="lg">
-                Download Partner Packet
+              <Button href="/contact" variant="primary" size="lg">
+                Request Partner Packet
               </Button>
               <a
                 href={`tel:${siteConfig.phoneResident.replace(/-/g, "")}`}

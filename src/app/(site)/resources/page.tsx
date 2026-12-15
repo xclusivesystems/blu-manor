@@ -22,7 +22,7 @@ import FaqAccordion from "@/components/resources/FaqAccordion";
 export const metadata: Metadata = {
   title: "Resources & Documents | Resident Handbook & Forms | Blu Manor",
   description:
-    "Download Blu Manor's resident handbook, house rules, application forms, and partner packets. Employment, education, and mental health resources.",
+    "Ask Blu Manor for the resident handbook, house rules, application form, and partner packet. Employment, education, and mental health support.",
   alternates: { canonical: "/resources" },
 };
 
@@ -50,9 +50,9 @@ export default function ResourcesPage() {
         <div className="max-w-6xl mx-auto">
           <AnimatedSection>
             <SectionHeader
-              label="Downloads"
+              label="On Request"
               title="Forms &amp; Documents"
-              description="Download important documents, forms, and handbooks related to the Blu Manor housing program."
+              description="Our team will send you any of these documents. Tell us which one you need."
             />
           </AnimatedSection>
 
@@ -68,6 +68,12 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Complete guide to policies, expectations, and resources for all residents.
                 </p>
+                <Link
+                  href="/contact"
+                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
+                >
+                  Request a copy →
+                </Link>
               </Card>
             </AnimatedSection>
 
@@ -82,6 +88,12 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Detailed rules and guidelines all residents are expected to follow.
                 </p>
+                <Link
+                  href="/contact"
+                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
+                >
+                  Request a copy →
+                </Link>
               </Card>
             </AnimatedSection>
 
@@ -96,6 +108,12 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Printable version of the housing application for offline submission.
                 </p>
+                <Link
+                  href="/contact"
+                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
+                >
+                  Request a copy →
+                </Link>
               </Card>
             </AnimatedSection>
 
@@ -110,6 +128,12 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Information packet for supervision officers and reentry professionals.
                 </p>
+                <Link
+                  href="/contact"
+                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
+                >
+                  Request a copy →
+                </Link>
               </Card>
             </AnimatedSection>
           </div>
@@ -121,9 +145,9 @@ export default function ResourcesPage() {
         <div className="max-w-6xl mx-auto">
           <AnimatedSection>
             <SectionHeader
-              label="Helpful Links"
-              title="External Resources"
-              description="Additional resources for employment, reentry support, and community services."
+              label="Support"
+              title="Community Resources"
+              description="Ask our team and we will point you to local help in each of these areas."
             />
           </AnimatedSection>
 
