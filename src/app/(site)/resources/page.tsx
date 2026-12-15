@@ -68,12 +68,6 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Complete guide to policies, expectations, and resources for all residents.
                 </p>
-                <a
-                  href="#"
-                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
-                >
-                  ↓ Download PDF
-                </a>
               </Card>
             </AnimatedSection>
 
@@ -88,12 +82,6 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Detailed rules and guidelines all residents are expected to follow.
                 </p>
-                <a
-                  href="#"
-                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
-                >
-                  ↓ Download PDF
-                </a>
               </Card>
             </AnimatedSection>
 
@@ -108,12 +96,6 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Printable version of the housing application for offline submission.
                 </p>
-                <a
-                  href="#"
-                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
-                >
-                  ↓ Download PDF
-                </a>
               </Card>
             </AnimatedSection>
 
@@ -128,12 +110,6 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Information packet for supervision officers and reentry professionals.
                 </p>
-                <a
-                  href="#"
-                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
-                >
-                  ↓ Download PDF
-                </a>
               </Card>
             </AnimatedSection>
           </div>
@@ -163,12 +139,6 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Job search assistance, resume building, and career development resources.
                 </p>
-                <a
-                  href="#"
-                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
-                >
-                  Visit Resource →
-                </a>
               </Card>
             </AnimatedSection>
 
@@ -183,12 +153,6 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   GED programs, vocational training, and continuing education opportunities.
                 </p>
-                <a
-                  href="#"
-                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
-                >
-                  Visit Resource →
-                </a>
               </Card>
             </AnimatedSection>
 
@@ -203,12 +167,6 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Counseling, substance abuse programs, and mental health support.
                 </p>
-                <a
-                  href="#"
-                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
-                >
-                  Visit Resource →
-                </a>
               </Card>
             </AnimatedSection>
 
@@ -223,12 +181,6 @@ export default function ResourcesPage() {
                 <p className="text-muted text-sm leading-relaxed mb-4 flex-1">
                   Free and low-cost legal assistance for reentry-related matters.
                 </p>
-                <a
-                  href="#"
-                  className="text-primary font-medium text-sm hover:text-primary-light transition-[color] duration-200 inline-flex items-center gap-1"
-                >
-                  Visit Resource →
-                </a>
               </Card>
             </AnimatedSection>
 

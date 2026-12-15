@@ -10,7 +10,7 @@ import SectionHeader from "@/components/ui/SectionHeader";
 export const metadata: Metadata = {
   title: "For Reentry Professionals — Partner With Blu Manor",
   description:
-    "Probation officers, parole officers, and case managers: partner with Blu Manor to place clients in structured, supervision-compliant transitional housing across Tampa Bay.",
+    "Probation and parole officers and case managers: partner with Blu Manor to place clients in structured, supervision-compliant transitional housing in Tampa Bay.",
   alternates: { canonical: "/partners" },
 };
 

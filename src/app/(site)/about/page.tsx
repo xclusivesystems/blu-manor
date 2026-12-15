@@ -10,7 +10,7 @@ import { siteConfig } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "About Us — Second Chance Housing in Tampa Bay, FL | Blu Manor",
   description:
-    "Learn about Blu Manor's mission to provide safe, structured transitional housing for men and women reentering the Tampa Bay community. Employment-focused, supervision-compliant.",
+    "Blu Manor's mission: safe, structured transitional housing for men and women reentering the Tampa Bay community. Employment-focused, supervision-compliant.",
   alternates: { canonical: "/about" },
 };
 

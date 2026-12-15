@@ -9,12 +9,11 @@ import { siteConfig } from "@/lib/constants";
 import AnimatedSection from "@/components/ui/AnimatedSection";
 import Button from "@/components/ui/Button";
 import SectionHeader from "@/components/ui/SectionHeader";
-import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Housing Locations — Transitional Housing Across Tampa Bay | Blu Manor",
+  title: "Transitional Housing Locations Across Tampa Bay | Blu Manor",
   description:
-    "Blu Manor operates 5+ transitional housing properties across the Tampa Bay area. Fully furnished shared rooms starting at $900/month, all utilities included. Felon-friendly and move-in ready.",
+    "Blu Manor runs 5+ transitional housing properties across Tampa Bay. Furnished shared rooms from $900/month, utilities included. Felon-friendly, move-in ready.",
   alternates: { canonical: "/housing" },
 };
 
@@ -81,16 +80,6 @@ export default function HousingPage() {
           {/* Property Card */}
           <AnimatedSection delay={0.1} className="mt-12">
             <div className="max-w-[480px] mx-auto rounded-xl bg-bg-card border border-border shadow-[0_4px_24px_rgba(15,22,35,0.4)] overflow-hidden">
-              {/* Card Image */}
-              <div className="relative w-full h-56 bg-bg-surface">
-                <Image
-                  src="/images/bedroom-shared.jpg"
-                  alt="Blu Manor — furnished shared room with twin beds"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-
               {/* Card Body */}
               <div className="p-6">
                 <h3 className="font-[family-name:var(--font-libre)] text-2xl font-bold text-foreground tracking-tight mb-1">
